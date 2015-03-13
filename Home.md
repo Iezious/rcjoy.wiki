@@ -1,12 +1,11 @@
-#summary Project description
+### Project description 
 
-== Project description ==
 
-This project is using Cortex M4 [http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090 STM32F429 Discovery board] from [http://www.st.com STMicroelectronics]. So the minimal setup is the board and any PC compatible joystick. And, for sure, some time to create your personal configuration.
+This project is using Cortex M4 [STM32F429 Discovery board](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090) from [STMicroelectronics](http://www.st.com). So the minimal setup is the board and any PC compatible joystick. And, for sure, some time to create your personal configuration.
 
 The full list of required hardware can be found on [hardware] page.
 
-== Project structure ==
+###Project structure
 
 The software part of the project consists of 4 parts:
 
