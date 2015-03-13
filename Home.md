@@ -19,9 +19,7 @@ The software part of the project consists of 4 parts:
 
 Some additional words about Configuration and Variables. The configuration is static part of your program. You can change it only using GUI Application from your PC. But variables and constants can be changed on the fly using internal board GUI without connecting to the PC.
 
-
-
-== Configuration (program) structure ==
+###Configuration (program) structure
 
  * The configuration consists of list of the models.
 
@@ -36,9 +34,9 @@ Some additional words about Configuration and Variables. The configuration is st
  * Links can be input or output, block takes values from input links, makes calculations and puts data into output links
 
  * There are 3 types of links :
-   # Axis (blue links and connections)
-   # Value (teal links and connections)
-   # Button (red links and connections)
+   ** Axis (blue links and connections)
+   ** Value (teal links and connections)
+   ** Button (red links and connections)
 
  * Link can be connected by following rules :
    # Input link of block can be connected only output link of other block
