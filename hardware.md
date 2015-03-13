@@ -12,4 +12,4 @@
 
  * Pack of wires.
 
-The wiring diagrams are in [connecting connecting guide] page.
+The wiring diagrams are in [connecting guide](connecting ) page.
