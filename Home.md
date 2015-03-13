@@ -39,8 +39,8 @@ Some additional words about Configuration and Variables. The configuration is st
    * Button (red links and connections)
 
  * Link can be connected by following rules :
-   # Input link of block can be connected only output link of other block
-   # Link can be connected only to the link of same type
+   * Input link of block can be connected only output link of other block
+   * Link can be connected only to the link of same type
 
  * Any model should have one and only one Joystick block
 
@@ -54,7 +54,7 @@ Some additional words about Configuration and Variables. The configuration is st
 
  * The axis values from joystick as well as axis value to PPM are mapped automatically.
 
-== Variables ==
+###Variables
 
 Some of the block types have configuration constants. It can be exponent level for exponent block, servo traveling borders for PPM mapping block, aileron efficiency for delta mixer etc. All those constants can be marked as "EEPROM" stored variables. It constant marked as "EEPROM" stored it means that value of this constant can be changed from internal board GUI without the PC connected.
 
@@ -65,6 +65,6 @@ There are some limitations about the stored values:
  * There are only 1024 slots for storing values
  * Since at this board we don't have the real EEPROM and writing values to the board flash, to prevent flash degradation the values are not been written immediately after the change. The firmware checks the variables every 2 minutes and makes the write if something was changed.
 
-== The configuration example ==
+###The configuration example
 
 You also can check the [simple_example example] configuration with full description as starting point.
