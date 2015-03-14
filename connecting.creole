@@ -12,7 +12,7 @@ Programming configuration is used to link your board to the PC and work with PC 
 
 Wiring diagram:
 
-{{https://rcjoy.googlecode.com/svn/downloads/Programming.gif|programming diagram}}
+{{downloads/Programming.gif|programming diagram}}
 
 || *FTDI* || *STM32F429D* ||
 || 5v || 5V ||
