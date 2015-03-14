@@ -13,9 +13,9 @@ First important thing here is the main tab switcher. You can see 2 tabs here and
 On main design field you can see several connected blocks. 
 
 Leftmost is Joystick block, it is configured to work with "Saitek F.L.Y. 5" joystick. This block has only output link nodes: 
- * 5 <span style="color:red;">Axis</span> nodes of ailerons (X) , elevator (Y), Rudder (Twist), Throttle ans Slider.
- * 14 button nodes of type <font color="red">*Button*</font>
- * 1 Hat node of <font color="teal">*Value*</font> type
+ * 5 <font color="red">**Axis**</font> nodes of ailerons (X) , elevator (Y), Rudder (Twist), Throttle ans Slider.
+ * 14 button nodes of type <font color="red">**Button**</font>
+ * 1 Hat node of <font color="teal">**Value**</font> type
 
 Right most is PPM output block with 8 input channels.
 
