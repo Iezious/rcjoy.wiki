@@ -4,7 +4,7 @@ The simple minimal configuration for 4 channel delta wing
 
 ### Configuration
 
-{{downloads/Example.gif}}
+![example](../downloads/Example.gif)
 
 ###Description
 
