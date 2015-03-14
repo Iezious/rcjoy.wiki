@@ -13,7 +13,7 @@ I've spent some time trying to find the solution which will work with my joystic
 I've tried different approaches and have at least 3 working solutions, but most useful and easy to repeat is current one, based on STM32F429 Discovery board. 
 
 
-== Links and information ==
+### Links and information
 
 Current version is for STM32F429 Discovery board. Download current binaries at: 
 https://rcjoy.googlecode.com/svn/downloads/RCJoy.P429.V.0.9.2.zip
