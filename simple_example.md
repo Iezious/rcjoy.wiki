@@ -1,22 +1,19 @@
-#summary The simple example configuration
-
-== Delta wing example ==
+## Delta wing example
 
 The simple minimal configuration for 4 channel delta wing
 
+### Configuration
 
-== Configuration ==
+{{downloads/Example.gif}}
 
-https://rcjoy.googlecode.com/svn/downloads/Example.gif
-
-== Description ==
+###Description
 
 First important thing here is the main tab switcher. You can see 2 tabs here and those tabs actually are models. This configuration contains 2 models : "Maxi swift" delta wing and "Twinstar". Current opened model is "Maxi swift".
 
 On main design field you can see several connected blocks. 
 
 Leftmost is Joystick block, it is configured to work with "Saitek F.L.Y. 5" joystick. This block has only output link nodes: 
- * 5 <font color="darkblue">*Axis*</font> nodes of ailerons (X) , elevator (Y), Rudder (Twist), Throttle ans Slider.
+ * 5 <span style="color:red;">Axis</span> nodes of ailerons (X) , elevator (Y), Rudder (Twist), Throttle ans Slider.
  * 14 button nodes of type <font color="red">*Button*</font>
  * 1 Hat node of <font color="teal">*Value*</font> type
 
