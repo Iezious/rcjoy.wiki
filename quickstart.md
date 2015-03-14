@@ -31,8 +31,7 @@ Now open sketch settings dialog via **Sketch -> Settings**
 
 Enter the path to your configuration *.bin file (not firmware, new file which will contain your project code), check that board type is STM32F429ZI and enable PC Communication module and PPM generator. Re-translator feature is experimental and disabled in current firmware, so those checkboxes are reserved for future.
 
-Click OK and then save your project *.xml file using 
-** File -> Save as** menu item.
+Click OK and then save your project *.xml file using File -> Save as menu item.
 
 Your project will consist of 2 files - main project *.xml file with all data you will enter and compiled *.bin representation of your project, which will be uploaded into board flash.
 
@@ -60,7 +59,7 @@ Save your project. Now you have joystick information in your project.
 
 ### Model creation
 
-Click on ** Models -> Create RC model **
+Click on **Models -> Create RC model**
 
 ![](downloads/model_dialog.png)
 
