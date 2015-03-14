@@ -3,11 +3,11 @@
 
 ### Preparing your board
 
-First step is: find all the [hardware] from the list. Then hardware must be connected in minimal configuration required for board programming - into [connecting#Programming_configuration Programming configuration]. Attach your FTDI board to USB port and wait until you will see the corresponding Com port in the system.
+First step is: find all the [hardware](hardware) from the list. Then hardware must be connected in minimal configuration required for board programming - into [Programming configuration](connecting#Programming_configuration). Attach your FTDI board to USB port and wait until you will see the corresponding Com port in the system.
 
 Now you need to upload the firmware into the board. Using jumpers or wires put the board into "System boot mode" and reboot it. 
 
-Start the GUI Application and choose in main menu *Board -> Upload firmware*.
+Start the GUI Application and choose in main menu **Board -> Upload firmware**.
 
 ![](downloads/boarddialog.gif)
 
@@ -25,19 +25,20 @@ The first step is complete.
 
 ### Creating your configuration file
 
-Now open sketch settings dialog via *Sketch -> Settings*
+Now open sketch settings dialog via **Sketch -> Settings**
 
 ![](downloads/project_settings.png)
 
-Enter the path to your configuration **.bin** file (not firmware, new file which will contain your project code), check that board type is STM32F429ZI and enable PC Communication module and PPM generator. Re-translator feature is experimental and disabled in current firmware, so those checkboxes are reserved for future.
+Enter the path to your configuration *.bin file (not firmware, new file which will contain your project code), check that board type is STM32F429ZI and enable PC Communication module and PPM generator. Re-translator feature is experimental and disabled in current firmware, so those checkboxes are reserved for future.
 
-Click OK and then save your project ** *.xml** file using *File -> Save as* menu item.
+Click OK and then save your project *.xml file using 
+** File -> Save as** menu item.
 
-Your project will consist of 2 files - main project ** *.xml ** file with all data you will enter and compiled ** *.bin** representation of your project, which will be uploaded into board flash.
+Your project will consist of 2 files - main project *.xml file with all data you will enter and compiled *.bin representation of your project, which will be uploaded into board flash.
 
 ### Creating your joystick configuration
 
-Now it's time to connect GUI with your board. Using *Board -> Connect* menu item choose right com port. Check that you have "Connected" status in status stream at bottom of application window. 
+Now it's time to connect GUI with your board. Using **Board -> Connect** menu item choose right com port. Check that you have "Connected" status in status stream at bottom of application window. 
 
 Create your joystick using **Joystick -> Capture from board** menu item.
 
