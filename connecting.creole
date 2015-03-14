@@ -1,0 +1,47 @@
+=== Introduction ===
+
+There are 2 wiring diagrams listed below: programming and working. The programming diagram shows how to connect FTDI module and prepare your board to uploading firmware. The working diagraom shows how to connect your LRS and SBEC module.
+
+I've divided the connection diagram into 2 files just to avoid the mess of wires in the picture and make it clean. In real application, for sure, you can combile both connection and don't need to disconnect FTDI wires when go flying. The only thing you really must do is disconnect external battery when connecting FTDI to PC. This can damage your board.
+
+Also take care about "System boot" mode - it's required not so often, only for uploading new firmware version (not your configuration). But detach board power before putting jumpers on pins to avoid board damage. 
+
+=== Programming configuration ===
+
+Programming configuration is used to link your board to the PC and work with PC GUI application. Using this configuration board takes power from FTDI module and SBEC battery *must be disconnected*. 
+
+Wiring diagram:
+
+{{https://rcjoy.googlecode.com/svn/downloads/Programming.gif|programming diagram}}
+
+|| *FTDI* || *STM32F429D* ||
+|| 5v || 5V ||
+|| GND || GND ||
+|| TX || PA10 ||
+|| RX || PA09 ||
+
+For uploading new firmware there are 2 additional steps are required. Board must be started in "System boot mode". To provide this connect using jumpers or wires:
+
+|| BOOT0 || VDD  ||
+|| PB2 || GND ||
+
+as shown on picture:
+
+!https://rcjoy.googlecode.com/svn/downloads/SystemBoot.jpg
+
+And reset board. Remove the jumpers after system update complete before reset.
+
+
+=== Working configuration ===
+
+Main working wiring diagram:
+
+!https://rcjoy.googlecode.com/svn/downloads/Working.gif
+
+Use 5V 1A SBEC to provide board power (check the voltage, it it exceed 5.5v it can damage the board!). The PPM signal is on *PB4* pin.
+
+|| Ext battery || SBEC || STM32F4 || LRS ||
+|| +12v (or as reqired for LRS) || *+* || || *+* ||
+|| GND || GND (or "-") || GND || GND (or "-") ||
+||  || +5V || 5V || ||
+||  ||  || PB4 || PPM In ||
