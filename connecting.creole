@@ -12,7 +12,7 @@ Programming configuration is used to link your board to the PC and work with PC 
 
 Wiring diagram:
 
-{{https://rcjoy.googlecode.com/svn/downloads/Programming.gif|programming diagram}}
+{{downloads/Programming.gif|programming diagram}}
 
 || *FTDI* || *STM32F429D* ||
 || 5v || 5V ||
@@ -27,7 +27,7 @@ For uploading new firmware there are 2 additional steps are required. Board must
 
 as shown on picture:
 
-!https://rcjoy.googlecode.com/svn/downloads/SystemBoot.jpg
+{{downloads/SystemBoot.jpg|System boot}}
 
 And reset board. Remove the jumpers after system update complete before reset.
 
@@ -36,7 +36,7 @@ And reset board. Remove the jumpers after system update complete before reset.
 
 Main working wiring diagram:
 
-!https://rcjoy.googlecode.com/svn/downloads/Working.gif
+{{downloads/Working.gif|Working config}}
 
 Use 5V 1A SBEC to provide board power (check the voltage, it it exceed 5.5v it can damage the board!). The PPM signal is on *PB4* pin.
 

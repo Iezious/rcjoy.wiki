@@ -1,6 +1,4 @@
-#summary Working with the board
-
-== Buttons and LEDS ==
+=== Buttons and LEDS ===
 
 As you can see the board has 2 buttons : black and blue. Black one is reset and I think it's all that I can say about it. 
 
@@ -14,7 +12,7 @@ Why touchscreen is disabled? There are 2 reasons: to prevent unwanted touches an
 
 Also board is equipped by built-in leds. They are located above the screen, under the blue button. The rule is simple: *Green led must be blinking*. If it doesn't - the board stacks.
 
-== USB and STR icons ==
+=== USB and STR icons ===
 
 There are 2 important icons are located in top-right corner. Green USB sign means that your joystick is attached and recognized by system. If you don't see it - the board can't work with your joystick or you forget to connect it.
 
@@ -23,8 +21,8 @@ The "STR" icon is the status of flash storage. It can be:
  * Yellow. It means that there are some changed values and they are still not written into the flash. After your flight wait till icon become gray before disable it.
  * Red. Flash write error occurred. Try to wait about 2 minutes till next write try. If it will not help - check troubleshooting section.
 
-== Main flight mode ==
-https://rcjoy.googlecode.com/svn/downloads/board_flightscreen.gif
+=== Main flight mode ===
+{{downloads/board_flightscreen.gif}}
 
 Here is main screen in flight mode. You can see model name (Skywalker); current flight mode (Acro) if your model has flight modes; set of the trimmers; last changed variable name and value; throttle cut information (if you see this red line - T/C is enabled).
 
@@ -32,7 +30,7 @@ The model name and mode are always visible. T/C line is visible only if it's act
 
 Now press the blue button and switch board into interactive mode. 
 
-https://rcjoy.googlecode.com/svn/downloads/board_flightscreen_full2.gif
+{{downloads/board_flightscreen_full2.gif}}
 
 The main menu appeared at the top:
  * Fl - flight screen
@@ -43,15 +41,15 @@ The main menu appeared at the top:
 
 Click the menu icons to switch the mode you need.
 
-== Models list == 
+=== Models list ===
 
-https://rcjoy.googlecode.com/svn/downloads/board_modellist.gif
+{{downloads/board_modellist.gif}}
 
 This is full list of models in your configuration. Currently selected mode highlighted by green color. Click on model to select one as active. 
 
-== Variables list ==
+=== Variables list ===
 
-https://rcjoy.googlecode.com/svn/downloads/board_varlist.gif
+{{downloads/board_varlist.gif}}
 
 List of all variables used in current model (not all, only related to current model). You see the name and value. Variable names can be marked with colors:
  * Green. This is flash stored variable. Change it and value will be stored till next change.
@@ -59,9 +57,9 @@ List of all variables used in current model (not all, only related to current mo
 
 Clicking at any variable will show you numpad dialog, where you can change the value:
 
-https://rcjoy.googlecode.com/svn/downloads/board_num.gif
+{{downloads/board_num.gif}}
 
-== Blocks list ==
+=== Blocks list ===
 
 Not enabled in current firmware.
 
