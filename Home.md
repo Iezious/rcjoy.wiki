@@ -29,3 +29,5 @@ Quick start guide: [quickstart](quickstart)
 Example configuration: [simple_example](simple_example)
 
 Working with the board: [board](board)
+
+The library of joyskicks : https://github.com/Iezious/rcjoy/tree/master/RCJoy.F429/Joysticks
