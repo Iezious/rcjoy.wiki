@@ -15,9 +15,6 @@ I've tried different approaches and have at least 3 working solutions, but most 
 
 ### Links and information
 
-Current version is for STM32F429 Discovery board. Download current binaries at: 
-https://rcjoy.googlecode.com/svn/downloads/RCJoy.P429.V.0.9.2.zip
-
 Project description: [intro](intro)
 
 Project hardware list: [hardware](hardware)
