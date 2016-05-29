@@ -1,8 +1,6 @@
 ### Current downloads
 
-V0.93A for STM32F429Disco : [RCJoy.P429V093A.zip](https://drive.google.com/file/d/0B7qKXhcdAsFpUklSbFhDRVd4aGc/view?usp=sharing)
-
-v0.92 USB Logger (for USB debug) : [RCJoy.USBDebug.03.zip](downloads/RCJoy.USBDebug.03.zip)
+V0.94 for STM32F429Disco : [RCJoy.P429V094.zip](https://drive.google.com/file/d/0B7qKXhcdAsFpbEhuaGY5MFJuQkU/view?usp=sharing)
 
 ### About the project
 
