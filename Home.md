@@ -1,6 +1,6 @@
 ### Current downloads
 
-V0.94 for STM32F429Disco : [RCJoy.P429V094.zip](https://drive.google.com/file/d/0B7qKXhcdAsFpbEhuaGY5MFJuQkU/view?usp=sharing)
+V0.94 for STM32F429Disco : [RCJoy.P429V094.zip](https://drive.google.com/file/d/0B7qKXhcdAsFpbEhuaGY5MFJuQkU/view?usp=sharing&resourcekey=0-OGiF2hRs1p9M-vaMx9JZqw)
 
 ### About the project
 
